@@ -7,9 +7,9 @@ pinMode(ledpin, OUTPUT);
 }
 void loop(){
 digitalWrite(ledpin, HIGH);
-delay(300);
+delay(500);
 digitalWrite(ledpin, LOW);
-delay(400);
+delay(500);
 
 
 }
